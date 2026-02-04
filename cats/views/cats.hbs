@@ -1,0 +1,12 @@
+<form method="GET" action="/">
+  <label>Min Age:
+    <input type="number" name="minAge" value="{{minAge}}">
+  </label>
+  <button type="submit">Filter</button>
+</form>
+
+<ul>
+  {{#each cats}}
+    <li><strong>{{name}}</strong> — Age: {{age}}, Breed: {{breed}}</li>
+  {{/each}}
+</ul>
